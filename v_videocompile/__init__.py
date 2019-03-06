@@ -14,7 +14,7 @@ import subprocess
 import platform
 import shutil
 
-home = '/usr/src/'
+home = '/usr/local/src/'
 
 
 class InstallError(Exception):
