@@ -7,23 +7,19 @@ def readme():
 
 setup(
     name='v_videocompile',
-    version='0.1',
+    version='0.2',
     description='Script to compile video tools for VEDA machines',
     url='http://github.com/edx/v_videocompile',
     author="edX",
     author_email="oscm@edx.org",
     license="GNU",
     packages=['v_videocompile'],
+    python_requires='>=3.13',
     include_package_data=True,
     install_requires=[
-        'pyyaml',
-        'nose',
+        'PyYAML==6.0.3',
         ],
     data_files=['build_repos.yaml'],
     scripts=['bin/v_videocompile'],
-    test_suite='nose.collector',
-    tests_require=['nose'],
     zip_safe=False
     )
-
-

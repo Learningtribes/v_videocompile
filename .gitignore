@@ -2,3 +2,10 @@
 .idea/
 
 .idea/vcs.xml
+
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv*/
